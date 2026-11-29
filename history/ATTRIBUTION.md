@@ -1,0 +1,41 @@
+# Time Maps historical geographic data collection
+
+This is an independently licensed geographic data collection, not a license for Time Maps application code.
+
+## Cliopatria / Seshat Global History Databank
+
+Primary data: https://github.com/Seshat-Global-History-Databank/cliopatria
+Revision: `5f433377139a6eeaeacbdc894b70f8805b72c8b5`, file `cliopatria.geojson.zip`.
+Scientific description: https://doi.org/10.1038/s41597-025-04516-9
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [upstream notice](licenses/CC-BY-4.0.md).
+Credit: Cliopatria, Seshat Global History Databank and its contributors.
+Changes: topology-preserving overview simplification (0.02 degrees), temporal partitioning and metadata normalization. No invented geometry, annual interpolation or silent topology repairs.
+
+## OpenHistoricalMap
+
+Supplementary Mongol Empire relation [2854350](https://www.openhistoricalmap.org/relation/2854350), version 68, retrieved 2026-11-21.
+Source: William R. Shepherd, *Historical Atlas* (1911), p. 92; OpenHistoricalMap contributors.
+Most members are CC0 under OHM's default terms. Member way [199902269](https://www.openhistoricalmap.org/way/199902269) is **CC BY 3.0**, not CC0.
+Credit for that member: Arab League, Rcsprinter123 and Hohum, *Khwarezmian Empire 1190–1220*, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Khwarezmian_Empire_1190_-_1220_(AD).svg); cited source Timothy May (2018), *The Mongol Empire*.
+License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+Changes: relation assembly by osmtogeojson, overview simplification and annual date normalization. Original relation and member tags/versions are preserved in [editable source JSON, gzip](sources/ohm-mongol.json.gz).
+The source labels this boundary **postulated** and has a growth/decline completeness warning; it remains a sourced approximate alternative, subordinate to Cliopatria.
+
+## André Ourednik · Historical Basemaps
+
+Revision: `4b5039e50d8d2464b065bd76ad6086cd4597108d`, [repository](https://github.com/aourednik/historical-basemaps), `geojson/world_100.geojson`.
+License: **[GNU GPL v3](licenses/GPL-3.0.txt)**, as published at the repository root. This is not CC BY, CC0 or an assumed permissive license.
+Credit: André Ourednik and Historical Basemaps contributors; upstream credits include ThinkQuest Team C006628.
+Fourteen reviewed political features are included as exact-year **100 CE** supplementary records. Cultural regions and unnamed features are not promoted into political states.
+Changes: reviewed political-feature selection, name crosswalk, overview simplification and period partitioning.
+The [complete editable original GeoJSON](sources/world_100.geojson), license and reproduction scripts (`scripts/history/import.py`, `source-policy.json`) are supplied in this project's source repository. The distributed JSON remains editable source, not a binary-only derivative. Preserve the GPL notice and corresponding editable data/reproduction scripts when redistributing this collection; no warranty is provided. Legal compatibility of future proprietary combinations requires its own review.
+
+## Existing sources
+
+AWMC Roman extent snapshots, Pleiades' Rome representative point and Itiner-e Roman roads retain their existing licenses and notices in the [original geographic source archive](/geography/roman-source-data.zip).
+
+## Priority and caveats
+
+Cliopatria > OpenHistoricalMap > Historical Basemaps > AWMC reference fallback > demonstration.
+Priority applies only to reviewed identical entities with overlapping valid dates. Different names/stages are never automatically merged based on shared Wikidata identifiers or spatial overlap. Lower-priority alternatives are retained for comparison, not unioned.
+Historical reconstruction is not surveyed precision. Modern coastlines are not reconstructions of ancient shorelines. Source intervals and event dates can disagree with conventional textbook dates; they are preserved rather than silently corrected.
