@@ -39,14 +39,3 @@ AWMC Roman extent snapshots, Pleiades' Rome representative point and Itiner-e Ro
 Cliopatria > OpenHistoricalMap > Historical Basemaps > AWMC reference fallback > demonstration.
 Priority applies only to reviewed identical entities with overlapping valid dates. Different names/stages are never automatically merged based on shared Wikidata identifiers or spatial overlap. Lower-priority alternatives are retained for comparison, not unioned.
 Historical reconstruction is not surveyed precision. Modern coastlines are not reconstructions of ancient shorelines. Source intervals and event dates can disagree with conventional textbook dates; they are preserved rather than silently corrected.
-## Pleiades historical gazetteer
-
-Pleiades contributors, [places and names CSV exports](https://atlantides.org/downloads/pleiades/dumps/), [credits and terms](https://pleiades.stoa.org/credits), CC BY 3.0. The gazetteer contains selected representative points rounded to six decimal places, source titles, attested Arabic names, broad date extrema, source IDs and version numbers. The immutable release manifest records checksums for both source snapshots and every derived shard. Source descriptions, footprints and elevation are outside this import. Date extrema can span discontinuous attestations. The imported catalogue is concentrated in the ancient Mediterranean and neighbouring regions. Its distribution reflects the source coverage.
-
-Rebuild from locally archived gzip CSV snapshots with `python scripts/history/import_pleiades.py places.csv.gz --names names.csv.gz`. Pin the snapshot digests in the resulting manifest when reviewing a new import. The original download links use the upstream latest aliases.
-
-## Derived Cliopatria boundary corrections
-
-Two French outlines (source records 5772 and 5823) use reviewed GEOS structure repairs for display. The overlay is pinned to the checksums of the source geometry after removing collapsed holes. GEOS checks found no change in bounding extent and a planar area delta below 1e-10 square degrees. The original source rings remain in the archived data.
-
-Six negative-to-zero intervals are eligible through 1 BCE in display and retrieval metadata. Cliopatria specifies negative BCE years, positive CE years and inclusive endpoints. The source endpoint zero is retained in the archived data. The import assigns no CE year to these intervals.
