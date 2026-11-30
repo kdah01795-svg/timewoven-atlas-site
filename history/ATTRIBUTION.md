@@ -50,3 +50,9 @@ Rebuild from locally archived gzip CSV snapshots with `python scripts/history/im
 Two French outlines (source records 5772 and 5823) use reviewed GEOS structure repairs for display. The overlay is pinned to the checksums of the source geometry after removing collapsed holes. GEOS checks found no change in bounding extent and a planar area delta below 1e-10 square degrees. The original source rings remain in the archived data.
 
 Six negative-to-zero intervals are eligible through 1 BCE in display and retrieval metadata. Cliopatria specifies negative BCE years, positive CE years and inclusive endpoints. The source endpoint zero is retained in the archived data. The import assigns no CE year to these intervals.
+
+## Americas and Oceania open knowledge
+
+[Wikidata structured data](https://www.wikidata.org/wiki/Wikidata:Licensing) is available under CC0. The importer uses Wikidata entity IDs, location statements, Arabic and English labels, selected year claims and relationship identifiers. For World Heritage entries it checks the UNESCO property identifier and Cultural/Mixed classification against the [World Heritage List export](https://whc.unesco.org/en/list/xml/). The generated application contains original summaries and property links. The UNESCO export's descriptions, photos and maps are outside the distributed dataset. Inscription years are not used as historical dates. Where only a reference point was verified, the entry retains an unspecified historical period.
+
+The join reserves identifiers of existing records, rejects competing coordinates or IDs for a UNESCO property and keeps separately identified places sharing a name. The Americas and Oceania modules load separately on demand. The generated manifest records SHA-256 digests of the source snapshots.
