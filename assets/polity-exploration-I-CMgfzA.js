@@ -1,1 +1,0 @@
-import{o as e,s as t}from"./history-DHQ3b4Gm.js";function n(n){return n.id===`ottoman`?{from:1299,to:1922}:{from:Math.max(t,n.start),to:Math.min(e,n.end)}}var r=[{entityId:`ottoman`,from:1844,to:1922,point:[28.98,41.01],city:{en:`Constantinople`,ar:`القسطنطينية`},file:`ottoman-1844.png`}];export{n,r as t};
