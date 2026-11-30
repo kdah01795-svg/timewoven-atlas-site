@@ -1,0 +1,19 @@
+Modern country and capital labels in Timewoven
+
+Country and capital names: mledoze/countries, Open Database License 1.0.
+https://github.com/mledoze/countries
+License: COUNTRY-DATA-LICENSE.txt
+
+Label coordinates and capital coordinates: Natural Earth, 1:10m Admin 0 Countries
+and Populated Places, public domain.
+https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+
+Flag artwork: flag-icons 7.5.0, MIT. Rasterized into a sprite for the atlas.
+https://github.com/lipis/flag-icons/tree/v7.5.0
+License: FLAG-ICONS-LICENSE.txt
+
+The atlas uses a subset, joins records by ISO alpha-2 identifiers, rounds
+coordinates, and makes small Arabic spelling corrections. Capital flags are a
+modern reference layer, shown only at the modern endpoint of the timeline.
+Capital assignments and flags with unresolved or transitional status may be
+omitted. The data does not establish historical sovereignty or boundaries.
