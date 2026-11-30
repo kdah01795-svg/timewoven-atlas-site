@@ -17,3 +17,8 @@ coordinates, and makes small Arabic spelling corrections. Capital flags are a
 modern reference layer, shown only at the modern endpoint of the timeline.
 Capital assignments and flags with unresolved or transitional status may be
 omitted. The data does not establish historical sovereignty or boundaries.
+
+Ottoman flag (1844–1922): Wikimedia Commons, public domain.
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Ottoman_Empire_(1844%E2%80%931922).svg
+Ottoman lifespan: Britannica, Ottoman Empire.
+https://www.britannica.com/place/Ottoman-Empire
