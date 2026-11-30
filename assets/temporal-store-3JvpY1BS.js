@@ -1,1 +1,0 @@
-var e=e=>Math.floor(e/(e>=1800?25:100))*(e>=1800?25:100),t=e=>({cliopatria:`Cliopatria / Seshat`,openhistoricalmap:`OpenHistoricalMap`,"historical-basemaps":`André Ourednik · Historical Basemaps`,awmc:`AWMC geodata`,demonstration:`Time Maps demonstration outline`})[e];export{t as n,e as t};
