@@ -67,6 +67,10 @@ The shaded relief is rendered from [Mapterhorn elevation tiles](https://mapterho
 
 Arabic map labels for the Mamluk Sultanate and Aq Qoyunlu follow established Arabic usage documented in the [Tadween research archive](https://www.tadween.sa/documents/researchDatabase/wkwx0w5z73.pdf#page=48). The Ramadanid label follows [Ahmad Sidqi Shuqayrat, The History of the Institution of Shaykh al-Islam in the Ottoman Era](https://ablibrary.net/book_content/b/14018/65?lang=ar). These are display labels for existing areas.
 
+## Regional physical waterways
+
+The overview lines for the Nile, Euphrates, Tigris, and Jordan come from the [Natural Earth 1:50m river centerlines](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/), available in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The atlas retains only these river features and rounds coordinates for the overview layer.
+
 ## Ottoman architecture card
 
 [Sultan Ahmet Mosque February 2013](https://commons.wikimedia.org/wiki/File:Sultan_Ahmet_Mosque_February_2013.jpg) by Arild Vågen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The [card thumbnail](../geography/sultan-ahmet-card.jpg) is resized and cropped and is available under the same license. The modern photograph illustrates Ottoman architecture.
