@@ -66,3 +66,7 @@ Arabic and English labels and aliases are drawn from [Wikidata structured data](
 The shaded relief is rendered from [Mapterhorn elevation tiles](https://mapterhorn.com/data-access/) using the Terrarium encoding. See [Mapterhorn attribution](https://mapterhorn.com/attribution/) for the contributing open digital elevation datasets and licenses. Relief is a visual layer under the dated political overlays.
 
 Arabic map labels for the Mamluk Sultanate and Aq Qoyunlu follow established Arabic usage documented in the [Tadween research archive](https://www.tadween.sa/documents/researchDatabase/wkwx0w5z73.pdf#page=48). The Ramadanid label follows [Ahmad Sidqi Shuqayrat, The History of the Institution of Shaykh al-Islam in the Ottoman Era](https://ablibrary.net/book_content/b/14018/65?lang=ar). These are display labels for existing areas.
+
+## Ottoman architecture card
+
+[Sultan Ahmet Mosque February 2013](https://commons.wikimedia.org/wiki/File:Sultan_Ahmet_Mosque_February_2013.jpg) by Arild Vågen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The [card thumbnail](../geography/sultan-ahmet-card.jpg) is resized and cropped and is available under the same license. The modern photograph illustrates Ottoman architecture.
