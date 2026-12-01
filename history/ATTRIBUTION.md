@@ -32,7 +32,7 @@ The [complete editable original GeoJSON](sources/world_100.geojson), license and
 
 ## Existing sources
 
-AWMC Roman extent snapshots, Pleiades' Rome representative point and Itiner-e Roman roads retain their existing licenses and notices in the [original geographic source archive](../geography/roman-source-data.zip).
+AWMC Roman extent snapshots, Pleiades' Rome representative point and Itiner-e Roman roads retain their existing licenses and notices in the [original geographic source archive](/geography/roman-source-data.zip).
 
 ## Priority and caveats
 

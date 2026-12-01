@@ -1,5 +1,5 @@
 {
-  "commit": "a1844f0362536cc08c2221d5fadb9088cafcd342",
+  "commit": "35ed495c21bd2045189aa4bff2e79c55c0ae6d1c",
   "gazetteer": {
     "counts": {
       "accepted": 19617,
@@ -275,7 +275,7 @@
     "source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz"
   },
   "inputs": {
-    "bun.lock": "5f208630cc40ddfe4bbd4f8320b190717f29614b8d4820cd8d1370f0c99e373e",
+    "bun.lock": "b4694ef127202d1695473e6cb32c12c3aac446eb300d51afd4dfec758f4e013a",
     "public/history/manifest.json": "18957d161e177a9ad8abac7240884c29ef63b3b5e96ef084cf598f99c1c1e93d",
     "scripts/history/build_tiles.py": "63590a2342b7849faaed51f6e25ccd523c269411310b4a7f056e20974442bcf6",
     "scripts/history/reviewed-boundary-repairs.json": "b273b3f8a2396128fd38e1405eaa50aacc1e40e3e16c48883b552ef75444ce93",
