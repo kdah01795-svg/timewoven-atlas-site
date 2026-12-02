@@ -67,6 +67,10 @@ The shaded relief is rendered from [Mapterhorn elevation tiles](https://mapterho
 
 Arabic map labels for the Mamluk Sultanate and Aq Qoyunlu follow established Arabic usage documented in the [Tadween research archive](https://www.tadween.sa/documents/researchDatabase/wkwx0w5z73.pdf#page=48). The Ramadanid label follows [Ahmad Sidqi Shuqayrat, The History of the Institution of Shaykh al-Islam in the Ottoman Era](https://ablibrary.net/book_content/b/14018/65?lang=ar). These are display labels for existing areas.
 
+## Physical overview colors
+
+The land overview is derived from [Natural Earth II (1:50m)](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/), available in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The shaded raster was reprojected to Web Mercator and downsampled into WebP tiles. It represents physical geography and does not assign historical control.
+
 ## Regional physical waterways
 
 The overview lines for the Nile, Euphrates, Tigris, and Jordan come from the [Natural Earth 1:50m river centerlines](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/), available in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The atlas retains only these river features and rounds coordinates for the overview layer.
