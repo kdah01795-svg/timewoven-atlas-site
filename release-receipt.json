@@ -41,7 +41,7 @@
     "assets/polity-exploration-DxHJZf74.js": "458485bdf11ba794eee5502e7fc6af72e26123305dd5ec7936ff892fa5f70eba",
     "assets/relation-labels-C4gfUFRB.js": "4d5909f988cb1bc1c0a494a457da35873e6dddf3e9b1587d0880c0fe0720d483",
     "assets/research-LbqjGnEv.js": "758143668a803862891a7e6209443f901d28716eeca93bb388e9a6272b91cdb6",
-    "assets/routes-BpIuSoL1.js": "5116011851f99034aa9daf2e5047c4f5700d7281b1c2f966a6cdb6e06949fc2b",
+    "assets/routes-BpIuSoL1.js": "b571db85897a0bcb093ef2e2c59fec6a00aa0885b0bd36b34ae710e95d3954db",
     "assets/searchInput-3TE5oTpE.js": "99984f29a999b32818e8724083130e9236a33cb409d4e876d8aecb4cbb805192",
     "assets/semantic.worker-dAF3AZU2.js": "a696ecd66d5118578eab2b1d5fa0f63379513442e32d5424a732f220252cc4d3",
     "assets/styles-DVRRiG_p.css": "a4e1c24fafef1ea0bbe0ad8db659fd2c1ef0b97e046c91538c6b359db5b067ea",
@@ -668,7 +668,34 @@
     "index.html": "a180c1189274209a8fa35c40c1afe110a69bb92670092a1ba709d8f404272461",
     "robots.txt": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b",
     "sitemap.xml": "1db6b5eed5f476a21def1858a096ad0b354a34cbee361b7611861aa9adbabca1",
-    "timewoven-preview.jpg": "08eb157a32e9bfdf1a5acf376c2882d9cfed25d985c55119fbb89b11152199c5"
+    "timewoven-preview.jpg": "08eb157a32e9bfdf1a5acf376c2882d9cfed25d985c55119fbb89b11152199c5",
+    "assets/reference-map-adapter.js": "7e13030f563897e271e68ac6d84bae63902b2e4b1f9cc31aad42a592eab04e74",
+    "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
+    "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
+    "reference-atlas/index.html": "b9b62aa96e3901be9c5a0dd19429fbaea295f86e0032beb3581996fc110db7b3",
+    "reference-atlas/atlas.css": "52becdf5b3cb1563b898f1b66a0bade0c5e3a3f65f27418aac24ed374473276c",
+    "reference-atlas/atlas.js": "12a4c271fb84a09dc2926879f11403e9653a35a3de9bf0954720cad1c3d8e66b",
+    "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
+    "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
+    "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
+    "reference-atlas/data/lakes.json": "44b914bd3bbcd59ad59ecd3c7cc494d5633c8a6904665cdb6fbdc54a2f3bd06a",
+    "reference-atlas/data/land.json": "7c9ad8fb547bbe77826b176ea70a8417d0339f25829969a7065a2d1acc0e1d21",
+    "reference-atlas/data/periods.json": "855ee50b798cb5aff92fa791a50625b36e1568183eb7e0c5cb074dfc4cb110b4",
+    "reference-atlas/data/1400.json": "7193bdb75937abb8cfe238e02d483b0903ddecf7ab5cbeb956b6bdcb2b11328a",
+    "reference-atlas/data/1500.json": "98b1fedbc5d9fb5e7d989bdad3a73bd99e9b778cc854b8e539e2f359374450b8",
+    "reference-atlas/vendor/BUNDLED-LICENSES.txt": "d6bc0ac488d4047a4a3fe686adcfeda5b5ea35ba990b9a9bb32134c9040ca90f",
+    "reference-atlas/vendor/Noto-Naskh-Arabic-OFL.txt": "a7a5a25eb188bf1cd96982030d53e23c33485c69b1044a562254226857ee13af",
+    "reference-atlas/vendor/leaflet.css": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6",
+    "reference-atlas/vendor/leaflet.js": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a",
+    "reference-atlas/vendor/Leaflet-LICENSE": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb",
+    "reference-atlas/data/reference/natural-bounds.json": "2fd12c74a7a368f94f64c5f165bee6ab85d7f77d64e3709da64e8338472f99de",
+    "reference-atlas/data/reference/bounds.json": "67e0033ba2eef013567c053cba64f9c3e4688520ed1d1ef7897f15c3b465ded5",
+    "reference-atlas/data/relief/available.json": "9fd61e02b679fd0550de48a244742773499ed1aa21ac1de73b690a123f6662a2"
   },
-  "schema": 1
+  "schema": 1,
+  "mapOverlay": {
+    "approvedRenderer": "af38429f06453f58774c5ecbc5c240543c0297dd",
+    "previousPagesHead": "6adf613f65e4319bb19f028df7185a4d3c2ba76e",
+    "scope": "Map visual surface and host integration. Historical archives and all other application components unchanged."
+  }
 }
