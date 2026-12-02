@@ -672,8 +672,8 @@
     "assets/reference-map-adapter.js": "7e13030f563897e271e68ac6d84bae63902b2e4b1f9cc31aad42a592eab04e74",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "4cc901f41b38f132495896061b3c6213f772b5174523cf4c117eb4869438fa51",
-    "reference-atlas/atlas.css": "52becdf5b3cb1563b898f1b66a0bade0c5e3a3f65f27418aac24ed374473276c",
+    "reference-atlas/index.html": "022c86c6343bbff665c7f477243b7fafeb3ec0616b1fab8ac66528632b221635",
+    "reference-atlas/atlas.css": "90f8d43450c815549013259874a5fdccf33cd26f7ced9c111e28eedb9bd207a7",
     "reference-atlas/atlas.js": "82fb91f1671998ceae7d33a14ba4a85a5ae65aaab2b942e18bd1841cb5a150db",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
@@ -700,6 +700,7 @@
     "scope": "Map visual surface and host integration. Historical archives and all other application components unchanged.",
     "archiveTransport": "Separate cached range URL from strict full-file fallback; shared historical files are unchanged.",
     "globeZoom": "Cropped projection at high zoom; progressively detailed terrain, historic boundaries and map labels; unchanged flat map.",
-    "globePerformance": "Off-thread terrain projection, progressively loaded elevation independent of optional texture, and bounded interactive rendering."
+    "globePerformance": "Off-thread terrain projection, progressively loaded elevation independent of optional texture, and bounded interactive rendering.",
+    "flatLandColor": "Soft neutral balance applied only to flat land imagery and terrain highlights. Sea, political palette, relief strength and globe unchanged."
   }
 }

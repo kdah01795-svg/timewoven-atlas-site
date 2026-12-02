@@ -65,3 +65,7 @@
 .app-embed .app-hide-political .hist-tile,.app-embed .app-hide-political .polity-label,.app-embed .app-hide-labels .polity-label,.app-embed .app-hide-cities .city-label,.app-embed .app-hide-cities .landmark-label{display:none}
 .app-embed .app-focus-polity .hist-tile path:not(.app-polity-active){display:none}
 @media(max-height:350px){.app-embed .maptools{gap:4px;bottom:15px}.app-embed .maptools button{height:35px}}
+
+/* Flat land only. The sea, political fill/strokes, labels and globe do not use these filters. */
+.atlas-reference #map :is(.leaflet-refLandColor-pane,.leaflet-refWorldColor-pane,.leaflet-refCloseColor-pane){filter:url(#flat-earth-balance)}
+.atlas-reference #map :is(.leaflet-refWorldShade-pane,.leaflet-refShade-pane,.leaflet-relief-pane) :is(.leaflet-image-layer,.leaflet-tile){filter:url(#flat-relief-balance)}
