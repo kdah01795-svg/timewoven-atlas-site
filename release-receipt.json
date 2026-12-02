@@ -672,9 +672,9 @@
     "assets/reference-map-adapter.js": "7e13030f563897e271e68ac6d84bae63902b2e4b1f9cc31aad42a592eab04e74",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "b9b62aa96e3901be9c5a0dd19429fbaea295f86e0032beb3581996fc110db7b3",
+    "reference-atlas/index.html": "850c0282dc3853d1d0424f51072b0f33e6744458c506c713cd6647b188acced1",
     "reference-atlas/atlas.css": "52becdf5b3cb1563b898f1b66a0bade0c5e3a3f65f27418aac24ed374473276c",
-    "reference-atlas/atlas.js": "12a4c271fb84a09dc2926879f11403e9653a35a3de9bf0954720cad1c3d8e66b",
+    "reference-atlas/atlas.js": "96864c7efe2e99420130c25075f828778a375b235187a8d6d2844112b9f35104",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -696,6 +696,7 @@
   "mapOverlay": {
     "approvedRenderer": "af38429f06453f58774c5ecbc5c240543c0297dd",
     "previousPagesHead": "6adf613f65e4319bb19f028df7185a4d3c2ba76e",
-    "scope": "Map visual surface and host integration. Historical archives and all other application components unchanged."
+    "scope": "Map visual surface and host integration. Historical archives and all other application components unchanged.",
+    "archiveTransport": "Separate cached range URL from strict full-file fallback; shared historical files are unchanged."
   }
 }
