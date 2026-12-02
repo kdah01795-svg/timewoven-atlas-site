@@ -69,7 +69,7 @@ Arabic map labels for the Mamluk Sultanate and Aq Qoyunlu follow established Ara
 
 ## Physical overview colors
 
-The land overview is derived from [Natural Earth II (1:50m)](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/), available in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The shaded raster was reprojected to Web Mercator and downsampled into WebP tiles with ocean pixels removed using the [Natural Earth 1:50m land polygons](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/). It represents physical geography and does not assign historical control.
+The land overview is derived from [Natural Earth II (1:50m)](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/), available in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The shaded raster was reprojected to Web Mercator and downsampled into WebP tiles with additional regional detail and a luminance-only relief enhancement. Ocean pixels were removed using the [Natural Earth 1:50m land polygons](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/). It represents physical geography and does not assign historical control.
 
 ## Regional physical waterways
 
