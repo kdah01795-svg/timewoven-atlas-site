@@ -69,3 +69,10 @@
 /* Flat land only. The sea, political fill/strokes, labels and globe do not use these filters. */
 .atlas-reference #map :is(.leaflet-refLandColor-pane,.leaflet-refWorldColor-pane,.leaflet-refCloseColor-pane){filter:url(#flat-earth-balance)}
 .atlas-reference #map :is(.leaflet-refWorldShade-pane,.leaflet-refShade-pane,.leaflet-relief-pane) :is(.leaflet-image-layer,.leaflet-tile){filter:url(#flat-relief-balance)}
+
+/* Deep zoom: show local satellite texture through the unchanged polity palette. */
+.atlas-reference #map.ref-deep .leaflet-refCloseColor-pane{
+ z-index:295!important;
+ mix-blend-mode:soft-light;
+ filter:grayscale(1) contrast(.75) brightness(1.07);
+}

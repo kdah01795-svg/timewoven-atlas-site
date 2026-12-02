@@ -672,9 +672,9 @@
     "assets/reference-map-adapter.js": "7e13030f563897e271e68ac6d84bae63902b2e4b1f9cc31aad42a592eab04e74",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "022c86c6343bbff665c7f477243b7fafeb3ec0616b1fab8ac66528632b221635",
-    "reference-atlas/atlas.css": "90f8d43450c815549013259874a5fdccf33cd26f7ced9c111e28eedb9bd207a7",
-    "reference-atlas/atlas.js": "82fb91f1671998ceae7d33a14ba4a85a5ae65aaab2b942e18bd1841cb5a150db",
+    "reference-atlas/index.html": "764a93249822f6d84088ae0b4e0a02063f9f7897970a7a11b65ef815a089a76d",
+    "reference-atlas/atlas.css": "4b3a52fa3aeedeea52a7762b1e1bed6d1565b60b4fae43065ec6afc51512f90e",
+    "reference-atlas/atlas.js": "d0c66aebb03e3ae241f03265d018138389481d6c0801d72c02c462522f82c1d2",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -691,7 +691,8 @@
     "reference-atlas/data/reference/natural-bounds.json": "2fd12c74a7a368f94f64c5f165bee6ab85d7f77d64e3709da64e8338472f99de",
     "reference-atlas/data/reference/bounds.json": "67e0033ba2eef013567c053cba64f9c3e4688520ed1d1ef7897f15c3b465ded5",
     "reference-atlas/data/relief/available.json": "9fd61e02b679fd0550de48a244742773499ed1aa21ac1de73b690a123f6662a2",
-    "reference-atlas/terrain-worker.js": "0ad661accfd4aa8d40fddf6274b2081af2b6d102f7b18662b25b89a9e3fa1a14"
+    "reference-atlas/terrain-worker.js": "0ad661accfd4aa8d40fddf6274b2081af2b6d102f7b18662b25b89a9e3fa1a14",
+    "reference-atlas/flat-terrain-worker.js": "4cfb959d65b913fcdcd6f0c357c44df70e50aad89ffed8a31bbe2f81c901f85b"
   },
   "schema": 1,
   "mapOverlay": {
@@ -701,6 +702,7 @@
     "archiveTransport": "Separate cached range URL from strict full-file fallback; shared historical files are unchanged.",
     "globeZoom": "Cropped projection at high zoom; progressively detailed terrain, historic boundaries and map labels; unchanged flat map.",
     "globePerformance": "Off-thread terrain projection, progressively loaded elevation independent of optional texture, and bounded interactive rendering.",
-    "flatLandColor": "Soft neutral balance applied only to flat land imagery and terrain highlights. Sea, political palette, relief strength and globe unchanged."
+    "flatLandColor": "Soft neutral balance applied only to flat land imagery and terrain highlights. Sea, political palette, relief strength and globe unchanged.",
+    "deeperZoom": "Native zoom 11–12 land imagery and terrain on the flat map; globe zoom to 128x with bounded native detail, clipped viewport rendering, and unchanged palette."
   }
 }
