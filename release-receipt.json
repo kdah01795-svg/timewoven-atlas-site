@@ -672,9 +672,9 @@
     "assets/reference-map-adapter.js": "1f313fb44b4c5803b39ee2cb10c039e3d757eb7366d41e0fcbc44b9af5bad8c8",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "92c0bef6df73fdb3644f66c537f5acbb0738470108f4ff63b8708665b828deae",
+    "reference-atlas/index.html": "10e579c5a4ddb0b20d413a84b3720ebeba9b958dc34c666e46e7ddb4f2384fed",
     "reference-atlas/atlas.css": "8de94194f3a6ed9cc7b32e246ee15a022d2316779a00010f50e50d6b0609c310",
-    "reference-atlas/atlas.js": "1a0b95f926d36d67f19e8bff72abc3a6ca9e6dcc2153215ef9dc00c98bb84bb7",
+    "reference-atlas/atlas.js": "dd74d4bf9aec85c4f507c21002ace10616129d4a10e82c50a3f5a019666f7ddb",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -691,9 +691,10 @@
     "reference-atlas/data/reference/natural-bounds.json": "2fd12c74a7a368f94f64c5f165bee6ab85d7f77d64e3709da64e8338472f99de",
     "reference-atlas/data/reference/bounds.json": "67e0033ba2eef013567c053cba64f9c3e4688520ed1d1ef7897f15c3b465ded5",
     "reference-atlas/data/relief/available.json": "9fd61e02b679fd0550de48a244742773499ed1aa21ac1de73b690a123f6662a2",
-    "reference-atlas/terrain-worker.js": "0ad661accfd4aa8d40fddf6274b2081af2b6d102f7b18662b25b89a9e3fa1a14",
+    "reference-atlas/terrain-worker.js": "2f2cfdf63c18b55ceee0b66162b22fd19b58bb210e73b96969e3cc433e98795d",
     "reference-atlas/flat-terrain-worker.js": "4cfb959d65b913fcdcd6f0c357c44df70e50aad89ffed8a31bbe2f81c901f85b",
-    "reference-atlas/mobile-atlas.pack": "37c30d7d060f66e5f0090a79b2ae20e03150d2191005624a182124afb79523ef"
+    "reference-atlas/mobile-atlas.pack": "37c30d7d060f66e5f0090a79b2ae20e03150d2191005624a182124afb79523ef",
+    "reference-atlas/globe-overview-worker.js": "4be86aff7a648f64f87165ecee115bd2b528e926b37b9688eb3c178f62a71b13"
   },
   "schema": 1,
   "mapOverlay": {
@@ -706,6 +707,7 @@
     "flatLandColor": "Soft neutral balance applied only to flat land imagery and terrain highlights. Sea, political palette, relief strength and globe unchanged.",
     "deeperZoom": "Native zoom 11–12 land imagery and terrain on the flat map; globe zoom to 128x with bounded native detail, clipped viewport rendering, and unchanged palette.",
     "mobileStartup": "Compact pre-toned imagery on iOS, no large filter intermediates, deferred label and water startup, single range probe, no legacy renderer prewarm.",
-    "browserCompatibility": "Capability-based compact profiles, gzip decoding without native streams, and baseline image loading without GPU or bitmap-only features."
+    "browserCompatibility": "Capability-based compact profiles, gzip decoding without native streams, and baseline image loading without GPU or bitmap-only features.",
+    "globeSharpness": "Higher settled globe resolution in a viewport-bounded worker, earlier native relief, and clear overview coastlines without changing flat map settings."
   }
 }
