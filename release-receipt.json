@@ -672,9 +672,9 @@
     "assets/reference-map-adapter.js": "1f313fb44b4c5803b39ee2cb10c039e3d757eb7366d41e0fcbc44b9af5bad8c8",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "d422a0431ccfc5c9e088d5d140703f9ef86fae1365006a511fcfab57cfe7acac",
+    "reference-atlas/index.html": "b3a7cb8cb5d373804a875aa2ce95e9c0c4f99ae15fa1b3d0b1b414524402a9db",
     "reference-atlas/atlas.css": "8de94194f3a6ed9cc7b32e246ee15a022d2316779a00010f50e50d6b0609c310",
-    "reference-atlas/atlas.js": "ecf5410f5eafc91b7c6a244f5ffc8fa838cd3e2611b5163e2d21f7ddf3b8ce21",
+    "reference-atlas/atlas.js": "4843ce903826ea51a2386fd28b770db2fbf0e2e70afa241d9d837203fafffe0e",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -691,7 +691,7 @@
     "reference-atlas/data/reference/natural-bounds.json": "2fd12c74a7a368f94f64c5f165bee6ab85d7f77d64e3709da64e8338472f99de",
     "reference-atlas/data/reference/bounds.json": "67e0033ba2eef013567c053cba64f9c3e4688520ed1d1ef7897f15c3b465ded5",
     "reference-atlas/data/relief/available.json": "9fd61e02b679fd0550de48a244742773499ed1aa21ac1de73b690a123f6662a2",
-    "reference-atlas/terrain-worker.js": "2f2cfdf63c18b55ceee0b66162b22fd19b58bb210e73b96969e3cc433e98795d",
+    "reference-atlas/terrain-worker.js": "c5191b48d9c4adad3dc6b9f31f4db483d08d9a63796686d22615a89660cddd0f",
     "reference-atlas/flat-terrain-worker.js": "4cfb959d65b913fcdcd6f0c357c44df70e50aad89ffed8a31bbe2f81c901f85b",
     "reference-atlas/mobile-atlas.pack": "37c30d7d060f66e5f0090a79b2ae20e03150d2191005624a182124afb79523ef",
     "reference-atlas/globe-overview-worker.js": "4be86aff7a648f64f87165ecee115bd2b528e926b37b9688eb3c178f62a71b13"
@@ -710,6 +710,7 @@
     "browserCompatibility": "Capability-based compact profiles, gzip decoding without native streams, and baseline image loading without GPU or bitmap-only features.",
     "globeSharpness": "Higher settled globe resolution in a viewport-bounded worker, earlier native relief, and clear overview coastlines without changing flat map settings.",
     "globeTouch": "Stable canvas density during gestures, sharper moving overview and bounded geographic reuse of close-up terrain, without altering the flat view.",
-    "globeTouchWebKit": "Scope touch events to globe, use a fixed-size GPU projection at stable clarity where supported, and recover through a vector globe on drawing context failure."
+    "globeTouchWebKit": "Scope touch events to globe, use a fixed-size GPU projection at stable clarity where supported, and recover through a vector globe on drawing context failure.",
+    "globeMotionClarity": "Same full overview texture and per-device raster sampling when moving or idle, with active detailed terrain projection, history edges and hydrology during globe touch gestures."
   }
 }
