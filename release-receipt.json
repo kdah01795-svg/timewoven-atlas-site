@@ -672,9 +672,9 @@
     "assets/reference-map-adapter.js": "1f313fb44b4c5803b39ee2cb10c039e3d757eb7366d41e0fcbc44b9af5bad8c8",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "de4ba52ab5c12fa71572db9dbdff3d3a3dc8ff0049d6195d985272547a802ea5",
+    "reference-atlas/index.html": "d422a0431ccfc5c9e088d5d140703f9ef86fae1365006a511fcfab57cfe7acac",
     "reference-atlas/atlas.css": "8de94194f3a6ed9cc7b32e246ee15a022d2316779a00010f50e50d6b0609c310",
-    "reference-atlas/atlas.js": "202fd97a49ff82531e00a9eba6f13e61259a420fc96970444d600e15509315dd",
+    "reference-atlas/atlas.js": "ecf5410f5eafc91b7c6a244f5ffc8fa838cd3e2611b5163e2d21f7ddf3b8ce21",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -709,6 +709,7 @@
     "mobileStartup": "Compact pre-toned imagery on iOS, no large filter intermediates, deferred label and water startup, single range probe, no legacy renderer prewarm.",
     "browserCompatibility": "Capability-based compact profiles, gzip decoding without native streams, and baseline image loading without GPU or bitmap-only features.",
     "globeSharpness": "Higher settled globe resolution in a viewport-bounded worker, earlier native relief, and clear overview coastlines without changing flat map settings.",
-    "globeTouch": "Stable canvas density during gestures, sharper moving overview and bounded geographic reuse of close-up terrain, without altering the flat view."
+    "globeTouch": "Stable canvas density during gestures, sharper moving overview and bounded geographic reuse of close-up terrain, without altering the flat view.",
+    "globeTouchWebKit": "Scope touch events to globe, use a fixed-size GPU projection at stable clarity where supported, and recover through a vector globe on drawing context failure."
   }
 }
