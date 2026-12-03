@@ -36,6 +36,7 @@ export default function ReferenceAtlas(props){
  if(initial.current===null){
   const u=new URL(mapUrl);
   u.searchParams.set('style','reference');u.searchParams.set('embed','1');
+  if(new URLSearchParams(location.search).get('compact')==='1')u.searchParams.set('compact','1');
   u.searchParams.set('year',String(props.year));u.searchParams.set('lang',lang);
   initial.current=u.href;
  }

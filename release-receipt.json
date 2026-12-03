@@ -26,7 +26,7 @@
     "assets/grounded-dialogue-hezouuIO.js": "3f039860635dbfabd1de5706e1bd3e922686296f60d8ae78646816d732cbfa18",
     "assets/historical-people-BMQHqtal.js": "e4cb59182fa2e0e6d9f57c4c22b73cb1737a811c3bc7eb73da609596d26e29d7",
     "assets/history-Bwh2CRlr.js": "955097831d5f226224eb9bcc701770123bea651d40cf95efb815763f8f17126e",
-    "assets/index-D0S5BYR1.js": "53c257f9ccae75f7b579dbe03ab14db883e0aabeba14d70c10d37247055cc503",
+    "assets/index-D0S5BYR1.js": "2bfd1a9a7e33d37bc9fcb0c5542e7036e4ae17cb9ba8c836615c73ce4bae5d58",
     "assets/knowledge-CAWncwkS.js": "6db6ab959331e30a8a04d3e2bada450f6e9964d012029a37997e7d2aee5135f8",
     "assets/light-intent-DMaAtkRw.js": "4ba3e658c1790dc4710c377ce4dc6c54189af6baffabc8955dddda1888fb5c86",
     "assets/localization-Dt2v7hNx.js": "0cb751f6fd904537df0859592740d0c99d6656dc307b474e20f205e80f9005a8",
@@ -665,16 +665,16 @@
     "history/releases/79a93375840f63d55769/search/9.json": "72f0ae298661a536c0e57dbcd74eba308c0a09a09acac6e8c59cce15dd2e0f04",
     "history/sources/ohm-mongol.json.gz": "3d1b39ee17e0952a4b012a85aeb074ffb4f16b24cb7550666dd1b6c1fc5a301a",
     "history/sources/world_100.geojson": "d3dba3d4988e481d6438821b7fad847946f7d549c602ebc5a3b49c508358f6ef",
-    "index.html": "a180c1189274209a8fa35c40c1afe110a69bb92670092a1ba709d8f404272461",
+    "index.html": "429f0d2c55c532fb92e774f02dede9aa904dc19e8c98f2893b69132a614e9ed2",
     "robots.txt": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b",
     "sitemap.xml": "1db6b5eed5f476a21def1858a096ad0b354a34cbee361b7611861aa9adbabca1",
     "timewoven-preview.jpg": "08eb157a32e9bfdf1a5acf376c2882d9cfed25d985c55119fbb89b11152199c5",
-    "assets/reference-map-adapter.js": "7e13030f563897e271e68ac6d84bae63902b2e4b1f9cc31aad42a592eab04e74",
+    "assets/reference-map-adapter.js": "1f313fb44b4c5803b39ee2cb10c039e3d757eb7366d41e0fcbc44b9af5bad8c8",
     "reference-atlas/assets.pack": "69905bd6e8cc7db3bc9cc2c7482ea78e45bb88fd1573e7f958a54eb09beef583",
     "reference-atlas/credits.html": "2df93d00e2095eb8fe7e2427077d8c9c16d5ca44d0b4f3536cea4753423b1392",
-    "reference-atlas/index.html": "764a93249822f6d84088ae0b4e0a02063f9f7897970a7a11b65ef815a089a76d",
-    "reference-atlas/atlas.css": "4b3a52fa3aeedeea52a7762b1e1bed6d1565b60b4fae43065ec6afc51512f90e",
-    "reference-atlas/atlas.js": "d0c66aebb03e3ae241f03265d018138389481d6c0801d72c02c462522f82c1d2",
+    "reference-atlas/index.html": "05591674fe1703747176be17c0094d18eebe9b8b62252d06ce7fa13bcf9ab157",
+    "reference-atlas/atlas.css": "8de94194f3a6ed9cc7b32e246ee15a022d2316779a00010f50e50d6b0609c310",
+    "reference-atlas/atlas.js": "ff0cef6cf93ac751e40236d6a550f399e22b167dd00a4f6458bff50e13d432f9",
     "reference-atlas/data/1500-globe.json": "287a6e4fb696460223ef06799ac28264244da266f520ca49dd423ebe5600bb78",
     "reference-atlas/data/1400-globe.json": "59f9bc5fa1a15580712a56f24982459376aeb0c5a0f82dab1675bf5c17623331",
     "reference-atlas/data/rivers.json": "f5d60fa9f489b2da7ec425a6cc0568e22c06f31e1d43b0f93ff73535b1a1f1b5",
@@ -692,7 +692,8 @@
     "reference-atlas/data/reference/bounds.json": "67e0033ba2eef013567c053cba64f9c3e4688520ed1d1ef7897f15c3b465ded5",
     "reference-atlas/data/relief/available.json": "9fd61e02b679fd0550de48a244742773499ed1aa21ac1de73b690a123f6662a2",
     "reference-atlas/terrain-worker.js": "0ad661accfd4aa8d40fddf6274b2081af2b6d102f7b18662b25b89a9e3fa1a14",
-    "reference-atlas/flat-terrain-worker.js": "4cfb959d65b913fcdcd6f0c357c44df70e50aad89ffed8a31bbe2f81c901f85b"
+    "reference-atlas/flat-terrain-worker.js": "4cfb959d65b913fcdcd6f0c357c44df70e50aad89ffed8a31bbe2f81c901f85b",
+    "reference-atlas/mobile-atlas.pack": "37c30d7d060f66e5f0090a79b2ae20e03150d2191005624a182124afb79523ef"
   },
   "schema": 1,
   "mapOverlay": {
@@ -703,6 +704,7 @@
     "globeZoom": "Cropped projection at high zoom; progressively detailed terrain, historic boundaries and map labels; unchanged flat map.",
     "globePerformance": "Off-thread terrain projection, progressively loaded elevation independent of optional texture, and bounded interactive rendering.",
     "flatLandColor": "Soft neutral balance applied only to flat land imagery and terrain highlights. Sea, political palette, relief strength and globe unchanged.",
-    "deeperZoom": "Native zoom 11–12 land imagery and terrain on the flat map; globe zoom to 128x with bounded native detail, clipped viewport rendering, and unchanged palette."
+    "deeperZoom": "Native zoom 11–12 land imagery and terrain on the flat map; globe zoom to 128x with bounded native detail, clipped viewport rendering, and unchanged palette.",
+    "mobileStartup": "Compact pre-toned imagery on iOS, no large filter intermediates, deferred label and water startup, single range probe, no legacy renderer prewarm."
   }
 }

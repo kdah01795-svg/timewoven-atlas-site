@@ -76,3 +76,12 @@
  mix-blend-mode:soft-light;
  filter:grayscale(1) contrast(.75) brightness(1.07);
 }
+
+/* WebKit's compact profile: smaller pre-toned rasters, no full-map SVG filter surfaces. */
+.atlas-reference.compact-rasters #map{contain:paint}
+.atlas-reference.compact-rasters #map :is(.leaflet-refLandColor-pane,.leaflet-refWorldColor-pane,.leaflet-refCloseColor-pane),
+.atlas-reference.compact-rasters #map :is(.leaflet-refWorldShade-pane,.leaflet-refShade-pane,.leaflet-relief-pane) :is(.leaflet-image-layer,.leaflet-tile){
+ filter:none!important;
+}
+.atlas-reference.compact-rasters #map.ref-deep .leaflet-refCloseColor-pane{z-index:197!important;mix-blend-mode:normal}
+.atlas-reference.compact-rasters #map .hist-tile path{filter:none}
